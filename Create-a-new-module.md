@@ -9,6 +9,7 @@ The following steps explain how to refactor a module produced using nWidart's La
 * Create User, Admin and Layout view
 * Change js and scss file names, and create a new vue instance in js
 * Create an AuthServiceProvider and register it in the NGB Service Provider
+* Register breadcrumbs file
 * Implement logic for the main four module gates
 * Create controller methods to show user and admin pages
 * Create 6 permissions in libreoffice spreadsheet
