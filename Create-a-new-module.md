@@ -13,4 +13,4 @@ The following steps explain how to refactor a module produced using nWidart's La
 * Implement logic for the main four module gates
 * Create controller methods to show user and admin pages
 * Create 6 permissions in libreoffice spreadsheet
-* 
+* Check buttons, page loading, breadcrumbs, maintenance
